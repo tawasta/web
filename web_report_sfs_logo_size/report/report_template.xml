@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <template id="header" inherit_id="web_report_sfs.header">
+    <xpath expr="//div[@name='header-left-col']/img" position="attributes">
+      <attribute name="style" />
+      <attribute name="t-att-style">
+                'height: {}px; width: auto;'.format(company.company_logo_report_size or 90)
+            </attribute>
+    </xpath>
+  </template>
+</odoo>
