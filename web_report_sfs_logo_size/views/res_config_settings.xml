@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+  <record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.base.view.form.logo.size</field>
+    <field name="model">res.config.settings</field>
+    <field name="inherit_id" ref="base_setup.res_config_settings_view_form" />
+    <field name="arch" type="xml">
+      <xpath
+        expr="//field[@name='external_report_layout_id']/../../.."
+        position="after"
+      >
+        <setting id="company_logo_report_size" help="Set Company Logo size in reports">
+          <field name="company_logo_report_size" />
+        </setting>
+      </xpath>
+    </field>
+  </record>
+</odoo>
