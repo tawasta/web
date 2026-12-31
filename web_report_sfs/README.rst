@@ -14,8 +14,11 @@ Configuration
 =============
 * To hide header set variable "hide_header" to true before calling
   web.external_layout
-* To hide foooter set variable "hide_footer" to true before calling
+* To hide footer set variable "hide_footer" to true before calling
   web.external_layout
+* The footer shows the registered office and the website by default. To hide
+  them, enable "Hide registered office" or "Hide website" in the general
+  settings. The settings are company-specific.
 
 Usage
 =====
@@ -34,6 +37,7 @@ Contributors
 * Jarmo Kortetjärvi <jarmo.kortetjarvi@futural.fi>
 * Miika Nissi <miika.nissi@futural.fi>
 * Joona Isoaho <joona.isoaho@futural.fi>
+* Valtteri Lattu <valtteri.lattu@futural.fi>
 
 Maintainer
 ----------
