@@ -21,14 +21,14 @@
 {
     "name": "Report layout standard formatting",
     "summary": "Alter report layout to be similar to SFS 2487 standard formatting",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.1.0",
     "category": "Web",
     "website": "https://github.com/tawasta/web",
     "author": "Futural",
     "license": "AGPL-3",
     "application": False,
     "installable": True,
-    "depends": ["base", "web"],
+    "depends": ["base", "base_setup", "web"],
     "data": [
         "data/report_paperformat.xml",
         "data/company_paperformat.xml",

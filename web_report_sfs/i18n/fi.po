@@ -50,3 +50,35 @@ msgstr "<span>Verkkosivu:</span>"
 msgid "Confidential"
 msgstr "Luottamuksellinen"
 
+#. module: web_report_sfs
+#: model:ir.model.fields,field_description:web_report_sfs.field_base_document_layout__report_hide_registered_office
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_company__report_hide_registered_office
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_config_settings__report_hide_registered_office
+msgid "Hide registered office"
+msgstr "Piilota kotipaikka"
+
+#. module: web_report_sfs
+#: model_terms:ir.ui.view,arch_db:web_report_sfs.res_config_settings_view_form
+msgid "Leave the registered office out of the footer of printed documents"
+msgstr "Jätä kotipaikka pois tulostettavien asiakirjojen alatunnisteesta"
+
+#. module: web_report_sfs
+#: model:ir.model.fields,field_description:web_report_sfs.field_base_document_layout__report_hide_website
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_company__report_hide_website
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_config_settings__report_hide_website
+msgid "Hide website"
+msgstr "Piilota verkkosivu"
+
+#. module: web_report_sfs
+#: model_terms:ir.ui.view,arch_db:web_report_sfs.res_config_settings_view_form
+msgid "Leave the website out of the footer of printed documents"
+msgstr "Jätä verkkosivu pois tulostettavien asiakirjojen alatunnisteesta"
+
+#. module: web_report_sfs
+#: model:ir.model.fields,field_description:web_report_sfs.field_base_document_layout__web_address_size
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_company__web_address_size
+#: model:ir.model.fields,field_description:web_report_sfs.field_res_config_settings__web_address_size
+#: model_terms:ir.ui.view,arch_db:web_report_sfs.res_config_settings_view_form
+msgid "Web address upper padding"
+msgstr "Osoitelohkon ylämarginaali"
+

@@ -98,7 +98,10 @@
               <span t-field="company.email" />
               <br />
             </t>
-            <t name="company-website" t-if="company.website">
+            <t
+              name="company-website"
+              t-if="company.website and not company.report_hide_website"
+            >
               <span>Website:</span>
               <span t-field="company.website" />
               <br />
@@ -115,7 +118,11 @@
               <span t-field="company.vat" />
               <br />
             </t>
-            <t name="company-office" t-if="company.partner_id.city" class="row">
+            <t
+              name="company-office"
+              t-if="company.partner_id.city and not company.report_hide_registered_office"
+              class="row"
+            >
               <span>Registered office:</span>
               <span t-field="company.partner_id.city" />
               <br />

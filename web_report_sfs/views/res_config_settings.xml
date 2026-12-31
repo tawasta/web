@@ -12,6 +12,20 @@
         <setting id="web_address_size" help="Web address upper padding">
           <field name="web_address_size" />
         </setting>
+        <setting
+          id="report_hide_registered_office"
+          help="Leave the registered office out of the footer of printed documents"
+          company_dependent="1"
+        >
+          <field name="report_hide_registered_office" />
+        </setting>
+        <setting
+          id="report_hide_website"
+          help="Leave the website out of the footer of printed documents"
+          company_dependent="1"
+        >
+          <field name="report_hide_website" />
+        </setting>
       </xpath>
     </field>
   </record>

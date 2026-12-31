@@ -9,3 +9,11 @@ class ResConfigSettings(models.TransientModel):
         related="company_id.web_address_size",
         readonly=False,
     )
+    report_hide_registered_office = fields.Boolean(
+        related="company_id.report_hide_registered_office",
+        readonly=False,
+    )
+    report_hide_website = fields.Boolean(
+        related="company_id.report_hide_website",
+        readonly=False,
+    )
